@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Application de tâches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Ma Liste de Tâches</h1>
+        
+        <form id="todoForm" class="todo-form">
+            <input type="text" id="taskInput" placeholder="Ajouter une nouvelle tâche..." required>
+            <button type="submit">➕ Ajouter</button>
+        </form>
+        
+        <ul id="taskList" class="task-list">
+            <!-- Les tâches seront ajoutées ici dynamiquement -->
+        </ul>
+    </div>
+    
+    <script src="todo.js"></script>
+</body>
+</html>
